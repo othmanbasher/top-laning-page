@@ -1,0 +1,72 @@
+<svg viewBox="0 0 630 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Abstract geometric illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#233044"/>
+      <stop offset="1" stop-color="#1a2537"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#60A5FA"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+    <linearGradient id="blueSoft" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3B82F6" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#3B82F6" stop-opacity="0.1"/>
+    </linearGradient>
+  </defs>
+
+  <!-- base -->
+  <rect width="630" height="300" rx="4" fill="url(#bg)"/>
+
+  <!-- faint grid -->
+  <g stroke="#3B82F6" stroke-opacity="0.07" stroke-width="1">
+    <line x1="0" y1="60" x2="630" y2="60"/>
+    <line x1="0" y1="120" x2="630" y2="120"/>
+    <line x1="0" y1="180" x2="630" y2="180"/>
+    <line x1="0" y1="240" x2="630" y2="240"/>
+    <line x1="105" y1="0" x2="105" y2="300"/>
+    <line x1="210" y1="0" x2="210" y2="300"/>
+    <line x1="315" y1="0" x2="315" y2="300"/>
+    <line x1="420" y1="0" x2="420" y2="300"/>
+    <line x1="525" y1="0" x2="525" y2="300"/>
+  </g>
+
+  <!-- decorative dots -->
+  <g fill="#60A5FA" fill-opacity="0.35">
+    <circle cx="70" cy="55" r="3"/>
+    <circle cx="90" cy="55" r="3"/>
+    <circle cx="110" cy="55" r="3"/>
+    <circle cx="70" cy="75" r="3"/>
+    <circle cx="90" cy="75" r="3"/>
+    <circle cx="110" cy="75" r="3"/>
+  </g>
+
+  <!-- large accent ring -->
+  <circle cx="500" cy="90" r="60" fill="none" stroke="url(#blue)" stroke-width="10" stroke-opacity="0.85"/>
+  <circle cx="500" cy="90" r="26" fill="#3B82F6" fill-opacity="0.25"/>
+
+  <!-- rising bars (an "awesome/growth" motif) -->
+  <g>
+    <rect x="150" y="200" width="42" height="60" rx="6" fill="url(#blueSoft)"/>
+    <rect x="204" y="168" width="42" height="92" rx="6" fill="url(#blueSoft)"/>
+    <rect x="258" y="132" width="42" height="128" rx="6" fill="url(#blue)"/>
+    <rect x="312" y="176" width="42" height="84" rx="6" fill="url(#blueSoft)"/>
+    <rect x="366" y="150" width="42" height="110" rx="6" fill="url(#blueSoft)"/>
+  </g>
+
+  <!-- trend line over the bars -->
+  <polyline points="171,180 225,150 279,112 333,156 387,128 460,96"
+            fill="none" stroke="#93C5FD" stroke-width="3"
+            stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#DBEAFE">
+    <circle cx="171" cy="180" r="4"/>
+    <circle cx="225" cy="150" r="4"/>
+    <circle cx="279" cy="112" r="4"/>
+    <circle cx="333" cy="156" r="4"/>
+    <circle cx="387" cy="128" r="4"/>
+    <circle cx="460" cy="96" r="4"/>
+  </g>
+
+  <!-- floating rounded square, bottom-right -->
+  <rect x="520" y="200" width="70" height="70" rx="14" fill="none" stroke="#60A5FA" stroke-width="4" stroke-opacity="0.5"/>
+  <rect x="538" y="218" width="34" height="34" rx="8" fill="#3B82F6" fill-opacity="0.4"/>
+</svg>
