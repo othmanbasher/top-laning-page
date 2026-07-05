@@ -55,13 +55,18 @@ a {
     max-width: 400px;
     font-size: 18px;
     color: #E5E7EB;
+    font-weight: 200;
     gap: 8px;
+    margin: 0px;
+    padding: 0px;
 }
 
-.hero-text{
+h1{
     font-size: 48px;
     color: #F9FAF8;
     font-weight: 900;
+    margin: 0px;
+    padding: 0px;
 }
 
 .photo {
