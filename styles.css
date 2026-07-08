@@ -187,3 +187,10 @@ h2{
 .button1.button2 {
     border-color: #F9FAF8;
 }
+
+.footer {
+    display: flex;
+    justify-content: center;
+    background-color: #1F2937;
+    padding: 30px;
+}
